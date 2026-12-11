@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:21:40.211Z",
+  "generated_at": "2026-12-11T05:26:57.550Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-11T05:21:35.260Z",
       "language": "python",
       "lines": 5
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-11T05:26:56.830Z",
+      "last_pushed_at": "2026-12-11T05:26:56.830Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
